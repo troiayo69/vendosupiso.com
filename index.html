@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VendoSuPiso.com | Una nueva forma de vender tu hogar</title>
-  <link rel="icon" href="favicon.png" type="image/png" />
   <meta name="description" content="Una venta cuidada de principio a fin. Descubre una forma más personal de vender tu vivienda con VendoSuPiso.com." />
   <meta property="og:title" content="VendoSuPiso.com | Tu hogar merece una gran venta" />
   <meta property="og:description" content="Estrategia, presentación y acompañamiento para la venta de tu vivienda." />
@@ -71,7 +70,14 @@
       background: rgba(19, 19, 18, 0.85);
       backdrop-filter: blur(8px);
     }
-    .brand img { height: 56px; width: auto; }
+    .brand img {
+      height: 56px;
+      width: auto;
+      cursor: zoom-in;
+      transform-origin: left top;
+      transition: transform 0.3s ease;
+    }
+    .brand img:hover { transform: scale(2.6); }
 
     .navigation { display: flex; gap: 36px; font-size: 14px; }
     .navigation a,
